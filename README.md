@@ -147,7 +147,7 @@ All four SQL queries are available in the `queries.sql` file.
 
 The viva video explains the fundamental database concepts used in this project.
 
-**Video Link:** [Add Your Viva Video Link Here]
+**Video Link:** [https://docs.google.com/document/d/1raDyVAKqVb248SMGKTuUFbl7r_-KWYtmttS4e7_NNFk/edit?tab=t.0]
 
 Topics covered:
 
