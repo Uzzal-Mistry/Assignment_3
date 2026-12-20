@@ -105,7 +105,7 @@ The organizer relationship is separate from the attendance relationship.
 
 The ERD illustrates the database structure, attributes, primary keys, foreign keys, and relationships between the three tables.
 
-![EventHive ERD](https://drawsql.app/teams/uzzal-mistry/diagrams/eventhive-database-design)
+[View the EventHive ERD](https://drawsql.app/teams/uzzal-mistry/diagrams/eventhive-database-design)
 
 ## SQL Queries and Explanations
 
